@@ -46,6 +46,17 @@ $fsm->warn();
 $fsm->log();  // ['green', 'yellow']
 ```
 
+# is()
+The `can` funtion judge if the given state is the current state.
+```
+$fsm->is('yellow'); // true
+```
+
+# can()
+The `can` funtion judge if the current state can transform to the given state.
+```
+$fsm->can('green'); // false
+```
 
 
 
